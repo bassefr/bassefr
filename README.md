@@ -33,6 +33,7 @@
 ### 🗄️ **Bases de Données**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### 🔧 **Outils & Technologies**
 
@@ -54,8 +55,8 @@
 
 ## 📞 Contacte-moi
 
-📧 **Email** : [bassefrancoise@gmail.com](mailto:bassefrancoise@gmail.com)  
-💼 **LinkedIn** : *À venir...*  
+📧 **Email** : [bassefrancoise1@gmail.com](mailto:bassefrancoise@gmail.com)  
+💼 **LinkedIn** : [*À venir...*](https://www.linkedin.com/in/fran%C3%A7oise-basse-224566316/)  
 🌐 **Portfolio** : *À venir...*  
 🐙 **GitHub** : [@bassefr](https://github.com/bassefr)
 
