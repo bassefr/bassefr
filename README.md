@@ -56,7 +56,7 @@
 ## 📞 Contacte-moi
 
 📧 **Email** : [bassefrancoise1@gmail.com](mailto:bassefrancoise@gmail.com)  
-💼 **LinkedIn** : [*À venir...*](https://www.linkedin.com/in/fran%C3%A7oise-basse-224566316/)  
+💼 **LinkedIn** :https://www.linkedin.com/in/fran%C3%A7oise-basse-224566316/
 🌐 **Portfolio** : *À venir...*  
 🐙 **GitHub** : [@bassefr](https://github.com/bassefr)
 
