@@ -1,16 +1,15 @@
 # 👋 Salut, Je suis Françoise Basse !
+💻 Développeuse web et mobile | Diplômée en Génie Informatique
+🚀 Passionnée par le Développement Web & la Data Science
 
-💻 Étudiante en Licence 3 Génie Informatique | Passionnée par la Data Science & le Développement Web
+🚀 À propos de moi
 
----
+🎓 Formation : Diplômée en Génie Informatique (Bac+3)
+💻 Expérience pratique : 3 ans de programmation et de développement informatique
+🌱 Centres d'intérêt : Développement Web, Data Science,IA et nouvelles technologies
+🎯 Objectif : Concevoir des applications innovantes, performantes et adaptées aux besoins des utilisateurs.
 
-## 🚀 À propos de moi
-
-🎓 **Formation** : Étudiante en Licence 3 Génie Informatique  
-💼 **Passion** : Data Science & Développement Web  
-🌱 **Objectif** : Toujours en quête de nouveaux challenges technologiques  
-🎯 **Mission** : Créer des solutions innovantes et performantes
-
+Passionnée par l'informatique et la résolution de problèmes, je développe continuellement mes compétences à travers des projets pratiques et l'apprentissage de nouvelles technologies.
 ---
 
 ## 🛠️ Compétences Techniques
