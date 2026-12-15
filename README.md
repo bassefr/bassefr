@@ -9,7 +9,7 @@
 🌱 Centres d'intérêt : Développement Web, Data Science,IA et nouvelles technologies
 🎯 Objectif : Concevoir des applications innovantes, performantes et adaptées aux besoins des utilisateurs.
 
-Passionnée par l'informatique et la résolution de problèmes, je développe continuellement mes compétences à travers des projets pratiques et l'apprentissage de nouvelles technologies.
+Passionnée par la programmation et la résolution de problèmes, je développe continuellement mes compétences à travers des projets pratiques et l'apprentissage de nouvelles technologies.
 ---
 
 ## 🛠️ Compétences Techniques
